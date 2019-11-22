@@ -1,0 +1,1 @@
+The world that the players find themselves in is the world of [i forgot, please add later], on a small, snowy hill called Mt. Fuji. Before them, they find land split into three parts - a fiery stretch of volcanic activity, a dense forest, or land riddled with lakes and ponds. 
