@@ -1,4 +1,4 @@
-# Pages
+# Navigation
 <details>
 <summary>Project Lockjaw</summary>
 <br>
