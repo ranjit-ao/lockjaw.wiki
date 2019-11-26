@@ -9,5 +9,5 @@
 <details>
 <summary>Other</summary>
 <br>
-<p>&emsp;<a href="https://github.com/ranjit-ao/lockjaw/wiki">Infodump</a></p>
+<p>&emsp;<a href="https://github.com/ranjit-ao/lockjaw/wiki/Infodump">Infodump</a></p>
 </details>
