@@ -19,7 +19,7 @@
 <details>
 <summary>Non-Player Characters</summary>
 <br>
-<p>&emsp;&emsp;Edd</p>
+<p>&emsp;&emsp;<a hfred="https://github.com/ranjit-ao/lockjaw/wiki/Edd">Edd</a></p>
 <p>&emsp;&emsp;Lady Divinity</p>
 <p>&emsp;&emsp;LaBelle</p>
 <p>&emsp;&emsp;Gordon Ramsey</p>
