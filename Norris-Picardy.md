@@ -1,0 +1,7 @@
+Norris is a human wizard hailing from New York City. He is half Mexican, half Spanish, though was born in the US. He has an extensive amount of knowledge about flora of the world; having a PhD in botany. He used to sell plants and vegetables from a small farm further into the Midwest of the United States, also dealing in growing and selling plants illegal to have in the US despite being otherwise harmless, specializing especially in Mirabelle Plums. 
+
+Norris has a good deal of knowledge in chemistry in addition to botany, having taken several chemistry classes in school and continuing on to make himself a makeshift lab in his apartment. 
+
+His companion is a collection of animated rat bones he named Oscar Von Rattlebones, often seen wearing a small tophat. He was created when random items in his coat pocket flew out, shattering potions and chemicals on top of some bones during an attempt to impress a leader.
+
+He is a rather awkward character, lacking a little self awareness. Despite this, he tries to be as friendly as possible, acting welcoming but perhaps a little overbearing or pushy at times. He loves talking about his work, but often worries he might be making things too complex and will sometimes dumb down what he says excessively to the point others will feel exasperated.
