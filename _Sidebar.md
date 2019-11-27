@@ -10,7 +10,7 @@
 <summary>Player Characters</summary>
 <br>
 <p>&emsp;&emsp;<a href="https://github.com/ranjit-ao/lockjaw/wiki/Smoke-Rider">Smoke Rider</a></p>
-<p>&emsp;&emsp;Luna</p>
+<p>&emsp;&emsp;<a href="https://github.com/ranjit-ao/lockjaw/wiki/Luna">Luna</a></p>
 <p>&emsp;&emsp;Frost</p>
 <p>&emsp;&emsp;Kardew Sullivan</p>
 <p>&emsp;&emsp;<a href="https://github.com/ranjit-ao/lockjaw/wiki/Norris-Picardy">Norris Picardy</a></p>
