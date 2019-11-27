@@ -13,7 +13,7 @@
 <p>&emsp;&emsp;Luna</p>
 <p>&emsp;&emsp;Frost</p>
 <p>&emsp;&emsp;Kardew Sullivan</p>
-<p>&emsp;&emsp;Norris Picardy</p>
+<p>&emsp;&emsp;<a href="https://github.com/ranjit-ao/lockjaw/wiki/Norris-Picardy">Norris Picardy</a></p>
 </details>
 
 <details>
