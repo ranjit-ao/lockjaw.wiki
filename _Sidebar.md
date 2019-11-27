@@ -6,6 +6,7 @@
 <p>&emsp;&emsp;<a href="https://github.com/ranjit-ao/lockjaw/wiki/World">World</a></p>
 </details>
 
+<details>
 <summary>Player Characters</summary>
 <br>
 <p>&emsp;&emsp;Smoke Rider</p>
